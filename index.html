@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mowline Lawn Care | Lawn mowing in Raleigh, NC</title>
+<meta name="description" content="Weekly lawn mowing, edging and yard cleanup in Raleigh, NC. Free quote in one day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --turf:#2d6a3e; --turf-dark:#1d4a2a; --stripe:#34763f;
+  --ink:#13211a; --paper:#f4f7f5; --sun:#f5c431; --line:#d5ded8;
+  --head:'Bricolage Grotesque','Arial Black',Arial,sans-serif;
+  --body:'Figtree',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:-.02em}
+
+/* hero: mowed stripes */
+.hero{
+  background:repeating-linear-gradient(90deg,var(--turf) 0 70px,var(--stripe) 70px 140px);
+  color:#fff;padding:22px 0 90px;
+}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:70px}
+.logo{font-family:var(--head);font-weight:800;font-size:1.3rem;text-decoration:none}
+.nav-call{background:#fff;color:var(--turf-dark);font-weight:600;text-decoration:none;padding:9px 18px;border-radius:6px}
+.hero h1{font-size:clamp(2.5rem,7vw,4.9rem);font-weight:800;max-width:11em;text-shadow:0 2px 0 rgba(0,0,0,.15)}
+.hero p{font-size:1.2rem;max-width:30em;margin:22px 0 32px}
+.btn{display:inline-block;background:var(--sun);color:var(--ink);font-weight:600;text-decoration:none;padding:15px 28px;border-radius:6px;border:0;font:600 1.05rem var(--body);cursor:pointer}
+.btn:hover{background:#ffd54f}
+.hero .sub{display:block;margin-top:14px;font-size:.95rem;opacity:.9}
+
+section{padding:76px 0}
+section h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:12px}
+.lead{max-width:36em;color:#3d4d44;margin-bottom:38px}
+
+/* services as a price list */
+.prices{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:1fr auto;gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:1.3rem}
+.row p{grid-column:1;color:#3d4d44}
+.row .price{grid-row:1;grid-column:2;font-family:var(--head);font-weight:700;font-size:1.3rem;white-space:nowrap}
+.note{margin-top:18px;font-size:.95rem;color:#3d4d44}
+
+/* how it works */
+.band{background:var(--ink);color:#fff}
+.band .lead{color:#c9d6ce}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;counter-reset:s}
+.steps div{counter-increment:s;border-top:4px solid var(--sun);padding-top:16px}
+.steps h3{font-size:1.2rem;margin-bottom:6px}
+.steps h3::before{content:counter(s) ". "}
+.steps p{color:#c9d6ce;font-size:.98rem}
+
+/* reviews */
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:34px}
+blockquote{border-left:4px solid var(--turf);padding-left:18px;font-size:1.08rem}
+blockquote footer{margin-top:8px;font-size:.92rem;color:#51625a}
+
+/* quote form */
+.quote{background:#e6eee9}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:.95rem;display:grid;gap:5px}
+input,select,textarea{font:inherit;padding:12px 13px;border:1.5px solid #9fb0a6;border-radius:6px;background:#fff;width:100%}
+textarea{min-height:90px;resize:vertical}
+.fine{font-size:.88rem;color:#51625a}
+.area li{margin-left:1.1em;margin-bottom:4px}
+
+footer.site{background:var(--turf-dark);color:#dbe7df;padding:34px 0;font-size:.95rem}
+footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+@media(max-width:760px){
+  .hero{background:repeating-linear-gradient(90deg,var(--turf) 0 44px,var(--stripe) 44px 88px);padding-bottom:64px}
+  nav{padding-bottom:44px}
+  .steps,.quotes,.quote-grid{grid-template-columns:1fr}
+  section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#">Mowline Lawn Care</a>
+      <a class="nav-call" href="tel:+19195550142">(919) 555-0142</a>
+    </nav>
+    <h1>Your lawn, cut straight every week.</h1>
+    <p>Mowing, edging and yard cleanup for homes in Raleigh and nearby. Same crew each visit, and we text you when we're done.</p>
+    <a class="btn" href="#quote">Get a free quote</a>
+    <span class="sub">We reply within one business day.</span>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Services and prices</h2>
+    <p class="lead">Straight prices for a typical lot up to a quarter acre. Larger yards are quoted after a quick look.</p>
+    <div class="prices">
+      <div class="row"><h3>Weekly mowing</h3><span class="price">from $40</span><p>Mow, trim, edge and blow off driveways and walks.</p></div>
+      <div class="row"><h3>Every-other-week mowing</h3><span class="price">from $50</span><p>Good for slower growth in spring and fall.</p></div>
+      <div class="row"><h3>Spring or fall cleanup</h3><span class="price">from $180</span><p>Leaves, sticks and beds cleared and hauled away.</p></div>
+      <div class="row"><h3>Mulch install</h3><span class="price">from $95 per yard</span><p>Delivered, spread and edged around beds and trees.</p></div>
+      <div class="row"><h3>Hedge and shrub trimming</h3><span class="price">from $75</span><p>Shaped by hand, clippings removed.</p></div>
+    </div>
+    <p class="note">Sample prices for demonstration.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="lead">No contracts. Pause or cancel any time with a text.</p>
+    <div class="steps">
+      <div><h3>Send your address</h3><p>Fill out the short form below or call. We check your lot size on satellite view.</p></div>
+      <div><h3>Get a fixed price</h3><p>You get a quote by text or email, usually the same day.</p></div>
+      <div><h3>We show up</h3><p>First cut is on the day you pick. You pay after the job, by card or Venmo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What neighbors say</h2>
+    <p class="lead">Sample reviews, to be replaced with your client's real ones.</p>
+    <div class="quotes">
+      <blockquote>They show up on the same day every week and the lines are perfect. I stopped thinking about my lawn.<footer>Dana R., North Hills</footer></blockquote>
+      <blockquote>Quote came back in an hour and the price never changed. Cleaned up our whole yard before the HOA visit.<footer>Marcus T., Wakefield</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="quote">
+  <div class="wrap quote-grid">
+    <div>
+      <h2>Get your free quote</h2>
+      <p class="lead">Tell us where your lawn is and what you need. We'll send a price, not a sales pitch.</p>
+      <h3 style="font-size:1.15rem;margin-bottom:8px">Where we work</h3>
+      <ul class="area">
+        <li>Raleigh</li><li>Cary</li><li>Garner</li><li>Wake Forest</li><li>Knightdale</li>
+      </ul>
+      <p class="fine" style="margin-top:16px">Mon to Sat, 7am to 6pm.<br>hello@mowline-sample.com</p>
+    </div>
+    <form action="mailto:hello@mowline-sample.com" method="post" enctype="text/plain">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Phone or email<input name="contact" required></label>
+      <label>Street address<input name="address" required autocomplete="street-address"></label>
+      <label>What do you need?
+        <select name="service">
+          <option>Weekly mowing</option>
+          <option>Every-other-week mowing</option>
+          <option>Yard cleanup</option>
+          <option>Mulch install</option>
+          <option>Hedge trimming</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+      <label>Anything else? (optional)<textarea name="notes"></textarea></label>
+      <button class="btn" type="submit">Send my quote request</button>
+      <p class="fine">We only use your details to send your quote.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <span>&copy; 2026 Mowline Lawn Care. Licensed and insured.</span>
+    <span>Sample website by Brightline Web Studio</span>
+  </div>
+</footer>
+
+</body>
+</html>
